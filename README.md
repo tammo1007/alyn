@@ -102,34 +102,34 @@ Complete setups for one kind of work, curated by Alyn.
 
 ## Top 10 AI skills this week
 
-<sub>Week of November 30, 2026. Ranked by new GitHub stars, installs through Alyn and the Alyn Score, one skill per pack. [Live ranking →](https://alyn.dev/top-10-ai-skills-this-week)</sub>
+<sub>Week of December 7, 2026. Ranked by new GitHub stars, installs through Alyn and the Alyn Score, one skill per pack. [Live ranking →](https://alyn.dev/top-10-ai-skills-this-week)</sub>
 
 | # | Skill | By | Stars | Install |
 | :-: | --- | --- | --- | --- |
-| 1 | [**Impeccable**](https://alyn.dev/skills/impeccable)<br><sub>Use when the user wants to design, redesign, shape, critique, audit, polish, simplify,…</sub> | Paul Bakaus | ★ 117k<br><sub>+1.3k this week</sub> | `npx alyn-cli add impeccable` |
-| 2 | [**Hallmark**](https://alyn.dev/skills/hallmark)<br><sub>Design skill for websites and new pages that look designed, not generated. Use when the…</sub> | Hassan El Mghari | ★ 60.9k<br><sub>+1k this week</sub> | `npx alyn-cli add hallmark` |
-| 3 | [**Ponytail**](https://alyn.dev/skills/ponytail)<br><sub>Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy…</sub> | DietrichGebert<br><sub>Ponytail</sub> | ★ 198k<br><sub>+1.2k this week</sub> | `npx alyn-cli add ponytail` |
-| 4 | [**Code Review**](https://alyn.dev/skills/code-review)<br><sub>Review the changes since a fixed point (commit, branch, tag, or merge-base) along two…</sub> | Matt Pocock<br><sub>Matt Pocock</sub> | ★ 333k<br><sub>+1.6k this week</sub> | `npx alyn-cli add code-review` |
-| 5 | [**Agent Harness Construction**](https://alyn.dev/skills/agent-harness-construction)<br><sub>Design and optimize AI agent action spaces, tool definitions, and observation formatting…</sub> | affaan-m<br><sub>ECC</sub> | ★ 310k<br><sub>+1.2k this week</sub> | `npx alyn-cli add agent-harness-construction` |
-| 6 | [**UI UX Pro Max**](https://alyn.dev/skills/ui-ux-pro-max)<br><sub>UI/UX design intelligence for web, mobile, and desktop. This skill should be used when…</sub> | nextlevelbuilder<br><sub>Ui Ux Pro Max Skill</sub> | ★ 154k<br><sub>+906 this week</sub> | `npx alyn-cli add ui-ux-pro-max` |
-| 7 | [**Reverse Engineer Anything**](https://alyn.dev/skills/reverse-engineer-anything)<br><sub>Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser…</sub> | morluto<br><sub>REA</sub> | ★ 478k<br><sub>+2.9k this week</sub> | `npx alyn-cli add reverse-engineer-anything` |
-| 8 | [**Academy Guide**](https://alyn.dev/skills/academy-guide)<br><sub>Stop and check this skill before finishing any reply to a question about how to use…</sub> | Anthropic<br><sub>Anthropic</sub> | ★ 200k<br><sub>+1k this week</sub> | `npx alyn-cli add academy-guide` |
-| 9 | [**Analytics**](https://alyn.dev/skills/analytics)<br><sub>When the user wants to set up or audit analytics, or asks whether a metric or number is…</sub> | Corey Haines<br><sub>Marketingskills</sub> | ★ 62.6k<br><sub>+397 this week</sub> | `npx alyn-cli add analytics` |
-| 10 | [**Accessibility Engineering**](https://alyn.dev/skills/accessibility-engineering)<br><sub>Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations…</sub> | Addy Osmani<br><sub>Addy Osmani</sub> | ★ 120k<br><sub>+439 this week</sub> | `npx alyn-cli add accessibility-engineering` |
+| 1 | [**Hallmark**](https://alyn.dev/skills/hallmark)<br><sub>Design skill for websites and new pages that look designed, not generated. Use when the…</sub> | Hassan El Mghari | ★ 60.9k<br><sub>+0 this week</sub> | `npx alyn-cli add hallmark` |
+| 2 | [**Ponytail**](https://alyn.dev/skills/ponytail)<br><sub>Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy…</sub> | DietrichGebert<br><sub>Ponytail</sub> | ★ 198k<br><sub>+0 this week</sub> | `npx alyn-cli add ponytail` |
+| 3 | [**Agent Harness Construction**](https://alyn.dev/skills/agent-harness-construction)<br><sub>Design and optimize AI agent action spaces, tool definitions, and observation formatting…</sub> | affaan-m<br><sub>ECC</sub> | ★ 310k<br><sub>+0 this week</sub> | `npx alyn-cli add agent-harness-construction` |
+| 4 | [**Unslop**](https://alyn.dev/skills/unslop)<br><sub>Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a…</sub> | heydamir | ★ 21.5k<br><sub>+0 this week</sub> | `npx alyn-cli add unslop` |
+| 5 | [**Analytics**](https://alyn.dev/skills/analytics)<br><sub>When the user wants to set up or audit analytics, or asks whether a metric or number is…</sub> | Corey Haines<br><sub>Marketingskills</sub> | ★ 62.6k<br><sub>+0 this week</sub> | `npx alyn-cli add analytics` |
+| 6 | [**Academy Guide**](https://alyn.dev/skills/academy-guide)<br><sub>Stop and check this skill before finishing any reply to a question about how to use…</sub> | Anthropic<br><sub>Anthropic</sub> | ★ 200k<br><sub>+0 this week</sub> | `npx alyn-cli add academy-guide` |
+| 7 | [**Acreadiness Generate Instructions**](https://alyn.dev/skills/acreadiness-generate-instructions)<br><sub>Generate tailored AI agent instruction files via AgentRC instructions command. Produces…</sub> | GitHub<br><sub>Awesome Copilot</sub> | ★ 41.5k<br><sub>+0 this week</sub> | `npx alyn-cli add acreadiness-generate-instructions` |
+| 8 | [**Code Review**](https://alyn.dev/skills/code-review)<br><sub>Review the changes since a fixed point (commit, branch, tag, or merge-base) along two…</sub> | Matt Pocock<br><sub>Matt Pocock</sub> | ★ 333k<br><sub>+0 this week</sub> | `npx alyn-cli add code-review` |
+| 9 | [**GTM Strategy**](https://alyn.dev/skills/gtm-strategy)<br><sub>Create a go-to-market strategy covering marketing channels, messaging, success metrics,…</sub> | phuryn<br><sub>PM</sub> | ★ 28.3k<br><sub>+0 this week</sub> | `npx alyn-cli add gtm-strategy` |
+| 10 | [**Github Actions Templates**](https://alyn.dev/skills/github-actions-templates)<br><sub>Create production-ready GitHub Actions workflows for automated testing, building, and…</sub> | wshobson<br><sub>Agents</sub> | ★ 42.9k<br><sub>+0 this week</sub> | `npx alyn-cli add github-actions-templates` |
 
 ## Best AI skills by category
 
 <sub>The three highest-scoring skills in every category. Click to open.</sub>
 
 <details>
-<summary><b>Anti-slop</b> · Design Taste Frontend, Anti UI Slop, Avoid AI Writing</summary>
+<summary><b>Anti-slop</b> · Impeccable, Design Taste Frontend, Anti UI Slop</summary>
 <br>
 
 | Skill | What it does | By | Stars | Install |
 | --- | --- | --- | --- | --- |
+| [**Impeccable**](https://alyn.dev/skills/impeccable) | Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden,… | Paul Bakaus | ★ 117k | `npx alyn-cli add impeccable` |
 | [**Design Taste Frontend**](https://alyn.dev/skills/design-taste-frontend) | tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level… | Leonxlnx | ★ 121k | `npx alyn-cli add design-taste-frontend` |
 | [**Anti UI Slop**](https://alyn.dev/skills/anti-ui-slop) | Stop coding agents from shipping generic UI. Use UIZZE's 800,000+ real web and iOS screens to build… | GitHub | ★ 41.5k | `npx alyn-cli add anti-ui-slop` |
-| [**Avoid AI Writing**](https://alyn.dev/skills/avoid-ai-writing) | Audit and rewrite prose so it stops reading as machine-generated. Use this skill when asked to… | wshobson | ★ 42.9k | `npx alyn-cli add avoid-ai-writing` |
 
 [All anti-slop skills on Alyn →](https://alyn.dev/best-claude-skills/anti-slop)
 
@@ -161,14 +161,14 @@ Complete setups for one kind of work, curated by Alyn.
 
 </details>
 <details>
-<summary><b>Frontend</b> · Angular Developer, Backend Patterns, Design System</summary>
+<summary><b>Frontend</b> · Angular Developer, Accessibility Engineering, Backend Patterns</summary>
 <br>
 
 | Skill | What it does | By | Stars | Install |
 | --- | --- | --- | --- | --- |
 | [**Angular Developer**](https://alyn.dev/skills/angular-developer) | Generates Angular code and provides architectural guidance. Trigger when creating projects,… | affaan-m | ★ 310k | `npx alyn-cli add angular-developer` |
+| [**Accessibility Engineering**](https://alyn.dev/skills/accessibility-engineering) | Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use… | Addy Osmani | ★ 120k | `npx alyn-cli add accessibility-engineering` |
 | [**Backend Patterns**](https://alyn.dev/skills/backend-patterns) | Backend architecture patterns, API design, database optimization, and server-side best practices… | affaan-m | ★ 310k | `npx alyn-cli add backend-patterns` |
-| [**Design System**](https://alyn.dev/skills/design-system) | Token architecture, component specifications, and slide generation. Three-layer tokens… | nextlevelbuilder | ★ 154k | `npx alyn-cli add design-system` |
 
 [All frontend skills on Alyn →](https://alyn.dev/best-claude-skills/frontend)
 
@@ -643,5 +643,5 @@ This README is generated from [alyn.dev](https://alyn.dev). To add a skill to Al
 
 <p align="center">
   <sub>If Alyn saves you time, a ⭐ helps other builders find it.<br>
-  MIT licensed. Last updated 2026-11-30.</sub>
+  MIT licensed. Last updated 2026-12-07.</sub>
 </p>
